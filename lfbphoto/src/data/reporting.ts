@@ -13,10 +13,10 @@ export const reporting: { heading: string; items: ReportingItem[] }[] = [
   {
     heading: 'Writing',
     items: [
+      { title: 'Mapping dissent: What 1,121 pieces of D.C. political street art say about the midterms', url: 'https://medillonthehill.medill.northwestern.edu/2026/11/mapping-dissent-what-1121-pieces-of-d-c-political-street-art-say-about-the-midterms/' },
       { title: 'ETHS community reacts to Halloween ICE arrests, campus lockdown with fear, anger', url: 'https://dailynorthwestern.com/2025/11/05/city/eths-community-reacts-to-halloween-ice-arrests-campus-lockdown-with-fear-anger/' },
       { title: 'For these zombies, ‘The Night of the Walking Dead’ ends at 10 p.m. sharp', url: 'https://dailynorthwestern.com/2026/11/13/lateststories/for-these-zombies-the-night-of-the-walking-dead-ends-at-10-p-m-sharp/' },
       { title: '‘A caring, warm presence’: Sorority house directors make students feel at home, manage behind-the-scenes', url: 'https://dailynorthwestern.com/2026/05/27/campus/a-caring-warm-presence-sorority-house-directors-make-students-feel-at-home-manage-behind-the-scenes/' },
-      { title: 'Putting the ‘cat’ in Wildcat: the furries and therians of WJ', url: 'https://wjpitch.com/feature/wj-feature/2025/03/07/putting-the-cat-in-wildcat-the-furries-and-therians-of-wj/' },
       { title: 'WJ community mourns student, supports family', url: 'https://wjpitch.com/news/wj-news/2024/12/13/wj-community-mourns-student-supports-family/' },
     ],
   },
